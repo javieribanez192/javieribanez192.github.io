@@ -42,43 +42,61 @@
     </section>
     <section class="wrap section research" id="research" aria-labelledby="research-heading">
       <div class="section-heading">
-        <div><p class="eyebrow">Portfolio</p><h2 id="research-heading">Selected research</h2></div>
-        <p class="section-note">Three studies in review. Full reports will be made available following publication approval.</p>
+        <div><h2 id="research-heading">Selected research</h2></div>
+        <p class="section-note">Three independent studies on security, operational risk and international trade.</p>
       </div>
       <div class="research-grid">
-        <!-- Add future research articles using the same markup. Keep unpublished files out of this public repository. -->
-        <article class="research-card">
-          <div class="region region-pacific"><span>Indo-Pacific</span><span>Intelligence assessment</span></div>
-          <div class="card-body">
-            <h3>Taiwan Strait: decision-oriented intelligence assessment</h3>
-            <p>Examines military activity, warning indicators and potential implications for Australian trade and supply chains.</p>
-            <ul class="methods" aria-label="Research methods"><li>OSINT</li><li>Indicators &amp; warning</li><li>GIS</li></ul>
-            <p class="availability"><span class="status-dot"></span>Report under review</p>
-          </div>
-        </article>
-        <article class="research-card">
-          <div class="region region-europe"><span>Europe</span><span>Scenario study</span></div>
-          <div class="card-body">
-            <h3>Cyber risk in European ports</h3>
-            <p>Models the potential logistical and commercial consequences of an IT disruption across major European ports.</p>
-            <ul class="methods" aria-label="Research methods"><li>Monte Carlo</li><li>Sensitivity analysis</li><li>Python</li></ul>
-            <p class="availability"><span class="status-dot"></span>Report under review</p>
-          </div>
-        </article>
-        <article class="research-card">
-          <div class="region region-redsea"><span>Middle East</span><span>Regional security brief</span></div>
-          <div class="card-body">
-            <h3>Yemen &amp; the Red Sea: conflict and maritime exposure</h3>
-            <p>Explores conflict dynamics in Yemen and the exposure of maritime trade and energy transport in the Red Sea corridor.</p>
-            <ul class="methods" aria-label="Research methods"><li>Conflict data</li><li>GIS</li><li>Trade exposure</li></ul>
-            <p class="availability"><span class="status-dot"></span>Report under review</p>
-          </div>
-        </article>
-      </div>
+<article class="research-card" id="taiwan-strait">
+   <div class="region"><span>Indo-Pacific</span><span>Intelligence assessment</span></div>
+   <div class="chart-preview"><img src="taiwan-strait-figure_2_air_sorties.png" alt="Monthly mean of reported air sorties across matched periods in 2025 and 2026" loading="lazy"></div>
+   <div class="card-body">
+     <p class="research-date">21 November 2026</p>
+     <h3>Taiwan Strait: decision-oriented intelligence assessment</h3>
+     <p>Military activity, warning indicators and the implications of a potential disruption to Australian trade and supply chains.</p>
+     <ul class="methods" aria-label="Research methods"><li>OSINT</li><li>Indicators &amp; warning</li><li>Geospatial analysis</li></ul>
+     <div class="card-actions"><a class="primary-action" href="taiwan-strait-report.pdf" target="_blank" rel="noopener">Read report <span aria-hidden="true">↗</span></a><a class="secondary-action" href="#material-taiwan-strait">Research materials <span aria-hidden="true">↓</span></a></div>
+   </div>
+ </article>
+<article class="research-card" id="european-ports">
+   <div class="region"><span>Europe</span><span>Scenario study</span></div>
+   <div class="chart-preview"><img src="european-ports-cargo_backlog.png" alt="Mean and 95th percentile of modelled cargo backlog in three European ports" loading="lazy"></div>
+   <div class="card-body">
+     <p class="research-date">November 2026</p>
+     <h3>Cyber risk in European ports</h3>
+     <p>A Monte Carlo scenario study of cargo backlog, recovery time and delay costs under hypothetical IT disruption.</p>
+     <ul class="methods" aria-label="Research methods"><li>Monte Carlo</li><li>Sensitivity analysis</li><li>Python</li></ul>
+     <div class="card-actions"><a class="primary-action" href="european-ports-report.pdf" target="_blank" rel="noopener">Read report <span aria-hidden="true">↗</span></a><a class="secondary-action" href="#material-european-ports">Research materials <span aria-hidden="true">↓</span></a></div>
+   </div>
+ </article>
+<article class="research-card" id="yemen-red-sea">
+   <div class="region"><span>Middle East</span><span>Regional security brief</span></div>
+   <div class="chart-preview"><img src="yemen-red-sea-weekly.png" alt="Weekly violent events recorded in Yemen from January to December 2026" loading="lazy"></div>
+   <div class="card-body">
+     <p class="research-date">18 December 2026</p>
+     <h3>Yemen &amp; the Red Sea: conflict and maritime exposure</h3>
+     <p>Conflict trends in Yemen, maritime security and the historical exposure of trade and energy transport in the Red Sea corridor.</p>
+     <ul class="methods" aria-label="Research methods"><li>ACLED · UCDP · GDELT</li><li>GIS</li><li>Trade exposure</li></ul>
+     <div class="card-actions"><a class="primary-action" href="yemen-red-sea-report.pdf" target="_blank" rel="noopener">Read report <span aria-hidden="true">↗</span></a><a class="secondary-action" href="#material-yemen-red-sea">Research materials <span aria-hidden="true">↓</span></a></div>
+   </div>
+ </article>      </div>
+      <div class="materials" aria-labelledby="materials-heading">
+        <h3 id="materials-heading">Research materials</h3>
+<details class="material" id="material-taiwan-strait">
+ <summary><span>Taiwan Strait: decision-oriented intelligence assessment</span><span class="expand-label">View files <span aria-hidden="true">+</span></span></summary>
+ <div class="material-body"><p>A structured assessment of reported activity, conditional exposure and collection priorities. The temporal calculations are reproducible; underlying GIS and complete primary-source coverage are limited.</p><ul class="file-list"><li><a href="taiwan-strait-research-package.zip" download>Complete research package (ZIP)</a></li><li><a href="taiwan-strait-README.md" target="_blank" rel="noopener">Methodology &amp; source notes <span aria-hidden="true">↗</span></a></li><li><a href="taiwan-strait-Taiwan_Strait_Analysis.py" target="_blank" rel="noopener">Python analysis <span aria-hidden="true">↗</span></a></li><li><a href="taiwan-strait-Taiwan_Analytical_Tradecraft_Annex_FINAL.docx" target="_blank" rel="noopener">Analytical annex (Word) <span aria-hidden="true">↗</span></a></li><li><a href="taiwan-strait-monthly_aggregate.csv" target="_blank" rel="noopener">Monthly aggregates <span aria-hidden="true">↗</span></a></li><li><a href="taiwan-strait-Primary_Source_Reconciliation_Log.csv" target="_blank" rel="noopener">Source reconciliation log <span aria-hidden="true">↗</span></a></li><li><a href="taiwan-strait-Evidence_Manifest_SHA256.csv" target="_blank" rel="noopener">Evidence manifest (SHA-256) <span aria-hidden="true">↗</span></a></li><li><a href="taiwan-strait-figure_2_air_sorties.png" target="_blank" rel="noopener">Figure 2 air sorties (PNG) <span aria-hidden="true">↗</span></a></li><li><a href="taiwan-strait-figure_3_median_line_crossings.png" target="_blank" rel="noopener">Figure 3 median line crossings (PNG) <span aria-hidden="true">↗</span></a></li><li><a href="taiwan-strait-figure_4_vessel_detections.png" target="_blank" rel="noopener">Figure 4 vessel detections (PNG) <span aria-hidden="true">↗</span></a></li><li><a href="taiwan-strait-figure_6_spatial_coverage.png" target="_blank" rel="noopener">Figure 6 spatial coverage (PNG) <span aria-hidden="true">↗</span></a></li></ul></div>
+ </details>
+<details class="material" id="material-european-ports">
+ <summary><span>Cyber risk in European ports</span><span class="expand-label">View files <span aria-hidden="true">+</span></span></summary>
+ <div class="material-body"><p>100,000 scenario draws applied to Rotterdam, Antwerp-Bruges and Hamburg. Results describe hypothetical consequences, not the likelihood of an attack or observed losses.</p><ul class="file-list"><li><a href="european-ports-research-package.zip" download>Complete research package (ZIP)</a></li><li><a href="european-ports-README.md" target="_blank" rel="noopener">Methodology &amp; source notes <span aria-hidden="true">↗</span></a></li><li><a href="european-ports-European_Ports_Cyber_Risk.py" target="_blank" rel="noopener">Python analysis <span aria-hidden="true">↗</span></a></li><li><a href="european-ports-cargo_backlog.png" target="_blank" rel="noopener">Cargo backlog (PNG) <span aria-hidden="true">↗</span></a></li><li><a href="european-ports-cost_sensitivity.png" target="_blank" rel="noopener">Cost sensitivity (PNG) <span aria-hidden="true">↗</span></a></li><li><a href="european-ports-sensitivity_summary.csv" target="_blank" rel="noopener">Sensitivity summary (CSV) <span aria-hidden="true">↗</span></a></li><li><a href="european-ports-simulation_summary.csv" target="_blank" rel="noopener">Simulation summary (CSV) <span aria-hidden="true">↗</span></a></li></ul></div>
+ </details>
+<details class="material" id="material-yemen-red-sea">
+ <summary><span>Yemen &amp; the Red Sea: conflict and maritime exposure</span><span class="expand-label">View files <span aria-hidden="true">+</span></span></summary>
+ <div class="material-body"><p>A descriptive comparison of onshore conflict and historical maritime flows using distinct sources and time windows. The data cannot establish causality or physical supply scarcity.</p><ul class="file-list"><li><a href="yemen-red-sea-research-package.zip" download>Complete research package (ZIP)</a></li><li><a href="yemen-red-sea-README.md" target="_blank" rel="noopener">Methodology &amp; source notes <span aria-hidden="true">↗</span></a></li><li><a href="yemen-red-sea-Yemen_Red_Sea_Analysis.py" target="_blank" rel="noopener">Python analysis <span aria-hidden="true">↗</span></a></li><li><a href="yemen-red-sea-oil_routes.png" target="_blank" rel="noopener">Oil routes (PNG) <span aria-hidden="true">↗</span></a></li><li><a href="yemen-red-sea-weekly.png" target="_blank" rel="noopener">Weekly (PNG) <span aria-hidden="true">↗</span></a></li></ul></div>
+ </details>      </div>
     </section>
     <section class="approach-band" id="approach" aria-labelledby="approach-heading">
       <div class="wrap section approach-grid">
-        <div><p class="eyebrow">Methodology</p><h2 id="approach-heading">Research approach</h2><p class="approach-intro">Connecting political context to structured evidence and decision-relevant questions.</p></div>
+        <div><h2 id="approach-heading">Research approach</h2><p class="approach-intro">Connecting political context to structured evidence and decision-relevant questions.</p></div>
         <div class="approach-list">
           <div><h3>Open-source research</h3><p>Collect and compare public sources, document limitations and distinguish observations from interpretation.</p></div>
           <div><h3>Quantitative and geographic analysis</h3><p>Use statistical analysis, data visualisation and spatial evidence to investigate patterns and exposure.</p></div>
@@ -87,7 +105,7 @@
       </div>
     </section>
     <section class="wrap section profile" id="profile" aria-labelledby="profile-heading">
-      <div><p class="eyebrow">About</p><h2 id="profile-heading">Javier Ibáñez</h2><p class="profile-subtitle">Political science background · Independent research</p></div>
+      <div><h2 id="profile-heading">Javier Ibáñez</h2><p class="profile-subtitle">Political science background · Independent research</p></div>
       <div class="profile-copy">
         <p>My academic background is in political science. I am developing a research portfolio at the intersection of geopolitical risk, strategic intelligence and data analysis, with a particular interest in security and international trade.</p>
         <p>My work explores how open-source evidence and quantitative methods can inform operational and strategic decisions. This portfolio presents independent research exercises rather than commissioned or official intelligence assessments.</p>
@@ -98,5 +116,8 @@
   <footer class="site-footer">
     <div class="wrap footer-inner"><span>© Javier Ibáñez</span><span>Geopolitical risk &amp; strategic intelligence</span><a href="#main">Back to top ↑</a></div>
   </footer>
+<script>
+document.querySelectorAll('a[href^="#material-"]').forEach(link=>link.addEventListener('click',()=>{const target=document.querySelector(link.getAttribute('href'));if(target)target.open=true;}));
+</script>
 </body>
 </html>

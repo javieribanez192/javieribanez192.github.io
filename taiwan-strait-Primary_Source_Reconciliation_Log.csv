@@ -1,0 +1,13 @@
+date,aircraft_total,median_line_cross,ships_total,primary_source_url,verified_aircraft,verified_crossings,verified_combined_ships,reconciliation_v37,verification_notes
+2025-02-15,19,15,9,,,,,PRIMARY NOT RETRIEVED,Original official daily bulletin not recovered in this search; do not infer from Feb 16 bulletin.
+2025-05-15,29,18,11,https://www.mnd.gov.tw/en/Publication/84415,29.0,18.0,11.0,MATCH,"Daily report 06:00 previous day to 06:00 report date, UTC+8."
+2025-08-15,7,2,7,https://www.mnd.gov.tw/en/news/plaact/84787,7.0,2.0,7.0,MATCH,"Daily report 06:00 previous day to 06:00 report date, UTC+8."
+2025-10-15,16,14,15,https://air.mnd.gov.tw/EN/News/News_Detail.aspx?CID=214&ID=58454,16.0,14.0,15.0,MATCH,"Daily report 06:00 previous day to 06:00 report date, UTC+8."
+2025-11-04,2,2,5,https://www.mnd.gov.tw/en/news/plaact/85065,2.0,2.0,5.0,MATCH,"Daily report 06:00 previous day to 06:00 report date, UTC+8."
+2025-11-12,0,0,0,https://www.mnd.gov.tw/en/news/plaact/85088,0.0,0.0,0.0,MATCH,"Daily report 06:00 previous day to 06:00 report date, UTC+8."
+2026-02-15,11,9,8,https://www.mnd.gov.tw/en/Publication/86193,11.0,9.0,8.0,MATCH,"Daily report 06:00 previous day to 06:00 report date, UTC+8."
+2026-05-15,0,0,8,https://www.mnd.gov.tw/en/news/plaact/86634,0.0,,8.0,MATCH; NO AIRCRAFT,Official states no PLA aircraft and 7 PLAN + 1 official vessel.
+2026-08-15,4,3,9,https://air.mnd.gov.tw/EN/News/News_Detail.aspx?CID=214&ID=59164,4.0,3.0,9.0,MATCH,"Daily report 06:00 previous day to 06:00 report date, UTC+8."
+2026-10-15,15,13,17,https://air.mnd.gov.tw/en/News/News_Detail.aspx?CID=214&ID=59311,15.0,13.0,17.0,MATCH,"Daily report 06:00 previous day to 06:00 report date, UTC+8."
+2026-11-04,22,0,12,https://air.mnd.gov.tw/EN/News/News_Detail.aspx?CID=214&ID=59367,22.0,,12.0,AIR+SHIP MATCH; CROSSING NOT VERIFIED,"MND 22 sorties, 7 PLAN + 5 official. ADIZ entry 14 is NOT established as median-line crossings; CSV zero is unverified."
+2026-11-12,7,0,9,https://www.mnd.gov.tw/en/news/plaact/88203,7.0,,9.0,MATCH MND; CONFLICTING AIR FORCE SHIP COUNT,MND 7 PLAN + 2 official = 9; Air Force Command 6 PLAN + 2 official = 8. Aircraft 7 matches both. Event press release 29 aircraft is a different intraday window.
